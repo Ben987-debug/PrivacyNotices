@@ -1,85 +1,124 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy – kinPin</title>
-  <style>
-    body {
-      font-family: system-ui, sans-serif;
-      padding: 1rem;
-      line-height: 1.6;
-      max-width: 600px;
-      margin: 0 auto;
-    }
-    h1, h2 {
-      margin-top: 1.5rem;
-    }
-    ul {
-      margin-left: 1.5rem;
-    }
-    a {
-      color: var(--brand, #0066cc);
-    }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>kinpin Privacy Policy</title>
+<style>
+  :root{--teal:#0d9488;--bg:#EAF2FA;--ink:#22303F;--muted:#6B7D92;--card:#fff;--line:#DCE9F6}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Inter,sans-serif;
+    background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#020617;--ink:#f1f5f9;--muted:#94a3b8;--card:#0f172a;--line:#1e293b}
+  }
+  header{position:sticky;top:0;background:rgba(234,242,250,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);padding:14px 20px;text-align:center}
+  @media (prefers-color-scheme:dark){header{background:rgba(2,6,23,.92)}}
+  header .word{font-size:17px;font-weight:800;color:var(--teal);letter-spacing:-.3px}
+  main{max-width:680px;margin:0 auto;padding:20px 16px 64px}
+  .hero{background:var(--card);border-radius:22px;padding:26px 22px;margin-bottom:12px;
+    box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  .hero h1{font-size:28px;letter-spacing:-.5px;margin:0 0 8px}
+  .hero p{margin:0;font-size:15px;line-height:1.6;color:var(--muted)}
+  section{background:var(--card);border-radius:22px;padding:20px 22px;margin-top:12px;
+    box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  h2{font-size:19px;margin:0 0 8px;letter-spacing:-.2px}
+  p,li{font-size:15px;line-height:1.65;color:var(--ink)}
+  section p{color:var(--ink);opacity:.85}
+  p{margin:8px 0}
+  ul{margin:8px 0;padding-left:22px}
+  li{margin:5px 0}
+  a{color:var(--teal)}
+  footer{max-width:680px;margin:0 auto;padding:0 16px calc(48px + env(safe-area-inset-bottom));text-align:center;color:var(--muted);font-size:13px}
+</style>
 </head>
 <body>
-  <h1>Privacy Policy – kinPin</h1>
-  <h2>1. Introduction</h2>
-  <p>kinPin ("the App") is a family shared-memory application that lets households post household updates ("spins"), hand off chores, track daily habits, and keep long-lived household facts in a shared vault.</p>
-  <p>This Privacy Policy explains what information kinPin may process, how it is used, and the choices available to users.</p>
-  <h2>2. Information We Collect</h2>
-  <p>Depending on the features you use, kinPin may process the following information:</p>
-  <ul>
-    <li><strong>Account information:</strong> Information used to create and manage your account, such as your username and other details you provide.</li>
-    <li><strong>Household information:</strong> Household names, member names, avatars, seat keys, and access roles you create or join.</li>
-    <li><strong>User-generated content:</strong> Spins, chore handoffs, check-ins, receipts, household facts, and other content you choose to create or share through the App.</li>
-    <li><strong>App data:</strong> Information required to maintain your settings, preferences, reminders, and app functionality.</li>
-    <li><strong>Notification tokens:</strong> Device push tokens used solely to deliver household reminders and updates you are part of.</li>
-    <li><strong>Technical information:</strong> Basic device, diagnostic, or connection information may be processed by the app infrastructure when necessary to operate, secure, and troubleshoot the service.</li>
-  </ul>
-  <p>kinPin will only process information that is necessary for its functionality or that you choose to provide.</p>
-  <h2>3. How We Use Information</h2>
-  <p>Information processed by kinPin may be used to:</p>
-  <ul>
-    <li>Create and maintain user accounts and households.</li>
-    <li>Enable household members to post, assign, and complete shared spins.</li>
-    <li>Deliver reminders and household updates, including push notifications.</li>
-    <li>Store user preferences and application state, including backups you export.</li>
-    <li>Maintain the security, reliability, and proper operation of the App.</li>
-    <li>Respond to support requests and address technical issues.</li>
-  </ul>
-  <h2>4. Sharing of Information</h2>
-  <p>kinPin does not sell users’ personal information.</p>
-  <p>Information may be shared with other members of your household when necessary to provide the features you choose to use, such as assigning a chore or posting a household update. Household creators choose per-item audiences (for example, who can see a vault anchor).</p>
-  <p>Information may also be processed by infrastructure or service providers that help operate the App. Such processing is limited to what is necessary for the relevant service.</p>
-  <p>Information may be disclosed when required by applicable law or when necessary to protect the security and integrity of the service.</p>
-  <h2>5. User Content and Visibility</h2>
-  <p>Content you share in a household may be visible to members of that household according to the audience you choose. Limited-access members only see spins they created or that are assigned to them.</p>
-  <p>kinPin does not guarantee that another member will keep shared content confidential or refrain from taking screenshots or otherwise copying it.</p>
-  <h2>6. Data Retention</h2>
-  <p>Information is retained for as long as necessary to provide the App's features, maintain accounts, meet legitimate operational requirements, or comply with applicable legal obligations.</p>
-  <p>Retention periods may vary depending on the type of information and the feature involved. Stamped receipts stay on the household board until cleared from the spin itself.</p>
-  <h2>7. Data Security</h2>
-  <p>Reasonable technical and organizational measures are used to protect information processed by kinPin against unauthorized access, loss, alteration, or disclosure.</p>
-  <p>No method of electronic storage or transmission can be guaranteed to be completely secure.</p>
-  <h2>8. Children's Privacy</h2>
-  <p>kinPin is a family app and children may use it together with their household. Accounts for young children should be created and supervised by a parent or guardian, who controls the household, its members, and per-item audiences.</p>
-  <p>If you believe personal information has been provided inappropriately, please contact us so the matter can be reviewed.</p>
-  <h2>9. Your Choices and Data Deletion</h2>
-  <p>You may stop using kinPin at any time.</p>
-  <p>If the App provides a family-deletion feature, you may use it to remove the household from the device. Otherwise, you may contact us using the details provided below to request account or data deletion.</p>
-  <p>Some information may need to be retained where required by law or for legitimate security purposes.</p>
-  <h2>10. Third-Party Services</h2>
-  <p>kinPin may rely on third‑party infrastructure or services to provide its functionality, such as cloud hosting, databases, and push-notification delivery. Those services may process information according to their own privacy policies.</p>
-  <p>Where applicable, users should review the privacy policies of those providers.</p>
-  <h2>11. Changes to This Policy</h2>
-  <p>This Privacy Policy may be updated as kinPin evolves or as legal requirements change. The latest version will be published at the same public URL, with the updated revision date.</p>
-  <h2>12. Contact Us</h2>
-  <p>For questions about this Privacy Policy, personal information, or data deletion, contact:</p>
-  <ul>
-    <li><strong>App:</strong> kinPin</li>
-    <li><strong>Developer:</strong> Tulpa</li>
-    <li><strong>Contact email:</strong> <a href="mailto:tulpa.apps@gmail.com">tulpa.apps@gmail.com</a></li>
-  </ul>
+<header><span class="word">kinpin</span></header>
+<main>
+  <div class="hero">
+    <h1>kinpin Privacy Policy</h1>
+    <p>kinpin respects your privacy. This Privacy Policy explains what information kinpin processes, how it is used, and the choices available to you.</p>
+  </div>
+
+  <section>
+    <h2>What kinpin Is</h2>
+    <p>kinpin ("the App") is a family shared-memory application. Households post household updates ("spins"), hand off chores, track daily habits, and keep long-lived household facts in a shared vault.</p>
+  </section>
+
+  <section>
+    <h2>Information We Collect</h2>
+    <p>Depending on the features you use, kinpin may process:</p>
+    <ul>
+      <li><strong>Account information</strong> used to create and manage your account, such as your username/handle and login credentials.</li>
+      <li><strong>Household information</strong> you create or join: household names, member names, avatars, seat keys, and access roles.</li>
+      <li><strong>User-generated content:</strong> spins, chore handoffs, check-ins, receipts, household facts, and other content you choose to create or share.</li>
+      <li><strong>App data</strong> required to maintain your settings, preferences, reminders, and app functionality — including backups you export.</li>
+      <li><strong>Notification tokens:</strong> device push tokens used solely to deliver household reminders and updates you are part of.</li>
+      <li><strong>Technical information:</strong> basic device, diagnostic, or connection information processed by the app infrastructure when necessary to operate, secure, and troubleshoot the service.</li>
+    </ul>
+    <p>kinpin only processes information that is necessary for its functionality or that you choose to provide.</p>
+  </section>
+
+  <section>
+    <h2>How We Use Information</h2>
+    <p>Information processed by kinpin may be used to:</p>
+    <ul>
+      <li>Create and maintain user accounts and households.</li>
+      <li>Enable household members to post, assign, and complete shared spins.</li>
+      <li>Deliver reminders and household updates, including push notifications.</li>
+      <li>Store user preferences and application state, including backups you export.</li>
+      <li>Maintain the security, reliability, and proper operation of the App.</li>
+      <li>Respond to support requests and address technical issues.</li>
+    </ul>
+    <p>We do not sell your personal information.</p>
+  </section>
+
+  <section>
+    <h2>Sharing</h2>
+    <p>Content you share in a household is visible to members of that household according to the audience you choose — for example, who can see a vault anchor. Limited-access members only see spins they created or that are assigned to them.</p>
+    <p>kinpin does not guarantee that another member will keep shared content confidential or refrain from taking screenshots or otherwise copying it.</p>
+    <p>Information may also be processed by infrastructure or service providers that help operate the App (such as cloud hosting, databases, and push-notification delivery). Such processing is limited to what is necessary for the relevant service.</p>
+    <p>Information may be disclosed when required by applicable law or when necessary to protect the security and integrity of the service.</p>
+  </section>
+
+  <section>
+    <h2>Security</h2>
+    <p>Passwords are securely hashed and are not stored as plain text. Reasonable technical and organizational measures protect information against unauthorized access, loss, alteration, or disclosure. No online service can guarantee absolute security.</p>
+  </section>
+
+  <section>
+    <h2>Retention and Deletion</h2>
+    <p>Information is retained for as long as necessary to provide the App's features, maintain accounts, meet legitimate operational requirements, or comply with applicable legal obligations. Stamped receipts stay on the household board until cleared from the spin itself.</p>
+    <p>You may stop using kinpin at any time. You can remove the household from a device with the family-deletion option in the App, or contact us to request account or data deletion. Some information may need to be retained where required by law or for legitimate security purposes.</p>
+  </section>
+
+  <section>
+    <h2>Children's Privacy</h2>
+    <p>kinpin is a family app and children may use it together with their household. Accounts for young children should be created and supervised by a parent or guardian, who controls the household, its members, and per-item audiences.</p>
+    <p>If you believe personal information has been provided inappropriately, please contact us so the matter can be reviewed.</p>
+  </section>
+
+  <section>
+    <h2>Third-Party Services</h2>
+    <p>kinpin may rely on third-party infrastructure or services — such as cloud hosting, databases, and push-notification delivery. Those services may process information according to their own privacy policies, which you should review where applicable.</p>
+  </section>
+
+  <section>
+    <h2>Changes to This Policy</h2>
+    <p>This Privacy Policy may be updated as kinpin evolves or as legal requirements change. The latest version will be published at the same public URL, with the updated revision date.</p>
+  </section>
+
+  <section>
+    <h2>Contact Us</h2>
+    <p>For questions about this Privacy Policy, personal information, or data deletion, contact:</p>
+    <ul>
+      <li><strong>App:</strong> kinpin</li>
+      <li><strong>Developer:</strong> Tulpa</li>
+      <li><strong>Contact email:</strong> <a href="mailto:tulpa.apps@gmail.com">tulpa.apps@gmail.com</a></li>
+    </ul>
+  </section>
+</main>
+<footer>kinpin · your family's shared memory</footer>
 </body>
 </html>
