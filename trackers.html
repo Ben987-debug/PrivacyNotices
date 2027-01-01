@@ -21,11 +21,9 @@
   main{max-width:680px;margin:0 auto;padding:20px 16px 64px}
   .hero{background:var(--card);border-radius:22px;padding:26px 22px;margin-bottom:12px;
     box-shadow:0 1px 3px rgba(0,0,0,.06)}
-  .hero-mark{width:78px;height:78px;border-radius:22px;background:var(--brand);display:flex;align-items:center;justify-content:center;
-    margin:0 auto 14px;box-shadow:0 4px 16px rgba(0,0,0,.18)}
-  @media (prefers-color-scheme:dark){.hero-mark{background:#f2f2f3}}
-  .hero-mark svg{width:46px;height:46px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-  @media (prefers-color-scheme:dark){.hero-mark svg{stroke:#1b1b1b}}
+  .hero-mark{width:78px;height:78px;border-radius:22px;background:#ffffff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;
+    margin:0 auto 14px;box-shadow:0 4px 16px rgba(0,0,0,.14)}
+  .hero-mark img{width:66px;height:66px;object-fit:contain;display:block}
   .hero h1{font-size:28px;letter-spacing:-.5px;margin:0 0 8px;text-align:center}
   .hero p{margin:0;font-size:15px;line-height:1.6;color:var(--muted);text-align:center}
   section{background:var(--card);border-radius:22px;padding:20px 22px;margin-top:12px;
@@ -45,14 +43,8 @@
 <header><span class="word">Trackers</span></header>
 <main>
   <div class="hero">
-    <div class="hero-mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24">
-        <circle cx="8.2" cy="8.2" r="5.2" />
-        <circle cx="8.2" cy="8.2" r="1.5" />
-        <path d="M12.6 11.6h5.6a2 2 0 0 1 2 2v2.1a2 2 0 0 1-2 2H7.2" />
-        <path d="M10.8 17.7v-1.9M13.6 17.7v-1.9M16.4 17.7v-1.9" />
-        <path d="M7.2 17.7v1.7" />
-      </svg>
+    <div class="hero-mark">
+      <img src="trackers-icon.png" alt="Trackers" width="68" height="68" />
     </div>
     <h1>Trackers Privacy Policy</h1>
     <p>Trackers respects your privacy. This Privacy Policy explains what information Trackers processes, where it stays, and the choices available to you.</p>
